@@ -1,7 +1,6 @@
 export default function RestaurantSignUp() {
   return (
     <>
-    <div className="container">
         SignUp Component
         <div>
           <div className="input-wrapper">
@@ -28,7 +27,6 @@ export default function RestaurantSignUp() {
           <div className="input-wrapper">
             <button className="button">Login</button>
           </div>
-        </div>
         </div>
     </>
   )
